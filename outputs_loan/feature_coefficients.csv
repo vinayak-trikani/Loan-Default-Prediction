@@ -1,0 +1,8 @@
+feature,coefficient
+cat__employment_status_Unemployed,1.9418804352001753
+num__existing_loans,1.2243195287088555
+cat__employment_status_Self-employed,-0.8942015600891975
+cat__employment_status_Employed,-0.8244025197522801
+num__income,-0.4372406421522564
+num__loan_amount,0.3832991245402559
+num__age,-0.25794143692916544
